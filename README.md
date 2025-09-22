@@ -406,3 +406,4 @@ $ git commit -m "Solved the conflict issue."
 ![cc license](./docs/images/c1887b04-8634-4965-a853-e76ab10887f6.png)
 
 이 가이드는 Creative Commons Attribution 4.0 (CCL 4.0)을 따릅니다.
+- study: first note
